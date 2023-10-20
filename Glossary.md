@@ -4,7 +4,7 @@
 
 **Provider** - represents a factory in the "map" that is capable of creating and/or delivering values to your application.
 
-There are different types of providers, we will list them all here:
+There are a few different types of providers:
 * class provider - given a class, instantiates it and returns the resulting instance;
 * instance provider - static value we will reuse in our code;
 * factory provider - calls a factory function on demand and returns a resulting value;
@@ -16,7 +16,7 @@ There are different types of providers, we will list them all here:
 
 There are (for now) two types of scopes available:
 * transient scope - a new value will be created with each resolve (like a new class will be instantiated for each resolution);
-* singleton scope - each resolve will return the same value across the container;
+* singleton scope - each resolve will return the same value across the container (will be cached forever);
 * custom scope - coming soon\**.
 
 ---
