@@ -1,12 +1,26 @@
-**Container** - The general principle behind the Inversion of Control is to give the container a token, and in exchange you get an instance/value. You can think simply of the container as being a map. Your application code declares the dependencies it needs, and container fetches them for you from its map. Each entry in the map consists of two parts: tokens and providers (see below ⬇️).
+**Container** - The general principle behind the Inversion of Control is to give the container a token, and in exchange you get an instance/value. You can think simply of the container as being a "map". Your application code declares the dependencies it needs, and the container fetches them for you from its map. Each entry in the map consists of two parts: **tokens** and **providers** which form **bindings**. The actual implementation of the container in Erange is far more complicated, but a map is a reasonable approximation of how it behaves so we will keep that as a simple "map" for the rest of the guide.
 
-**Token** - a key in the map that is used to fetch a particular value from the map. Can be a `string`, `number`, `symbol` and even a `class`\*.
+**Token** - a key that is used to fetch a particular value from the "map". Can be a `string`, `number`, `symbol`, and even a `class`\*.
 
-**Provider** - a value in the map that is used to create objects for your application. There are different types of providers, some of them we will list here:
+**Provider** - represents a factory in the "map" that is capable of creating and/or delivering values to your application.
+
+There are different types of providers, we will list them all here:
 * class provider - given a class, instantiates it and returns the resulting instance;
 * instance provider - static value we will reuse in our code;
-* 
+* factory provider - calls a factory function on demand and returns a resulting value;
+* alias provider - simply alias to another token.
 
-**Binding** -
+**Binding** - an object that corresponds to an entry in the "map". You add new entries to the container's "map" by creating bindings. Binding consists of two major pieces: token and provider. Besides this binding controls the behavior of the value resolution strategy based on the chosen scope.
+
+**Scope** - allows you to reuse values: for the lifetime of an application, a session, or a request.
+
+There are (for now) two types of scopes available:
+* transient scope - a new value will be created with each resolve (like a new class will be instantiated for each resolution);
+* singleton scope - each resolve will return the same value across the container;
+* custom scope - coming soon\**.
+
+---
 
 \* Actually class name is used as a key to the container's map, not the class itself.
+
+\** Work in progress.
