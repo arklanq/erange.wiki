@@ -57,3 +57,5 @@ Both IoC and DI are simple concepts, but they have deep implications in the way 
 * [Dependency injection / Wikipedia](https://en.wikipedia.org/wiki/Dependency_injection)
 * [Inversion of control (IoC) / Wikipedia](https://en.wikipedia.org/wiki/Inversion_of_control)
 * [Intro to Inversion of Control and Dependency Injection with Spring](https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring)
+* [Dependency injection in JavaScript / snyk.io](https://snyk.io/blog/dependency-injection-in-javascript/)
+* [Dependency Injection - Design Patterns in JavaScript / TomDoesTech](https://www.youtube.com/watch?v=W-Szy00-g_8&ab_channel=TomDoesTech)
