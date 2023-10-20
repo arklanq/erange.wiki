@@ -4,11 +4,15 @@
 import {container, Container, type ContainerCreationOptions} from 'erange';
 ```
 
+<br />
+
 **Token** - a key that is used to fetch a particular value from the "map". Can be a `string`, `number`, `symbol`, and even a `class`\*.
 
 ```typescript
 import {type Token} from 'erange';
 ```
+
+<br />
 
 **Provider** - represents a factory in the "map" that is capable of creating and/or delivering values to your application.
 
@@ -22,11 +26,15 @@ There are a few different types of providers:
 // It's an internal type, you do not need to import it anywhere
 ```
 
+<br />
+
 **Binding** - an object that corresponds to an entry in the "map". You add new entries to the container's "map" by creating bindings. Binding consists of two major pieces: token and provider. Besides this binding controls the behavior of the value resolution strategy based on the chosen scope.
 
 ```typescript
 // It's an internal type, you do not need to import it anywhere
 ```
+
+<br />
 
 **Scope** - allows you to reuse values: for the lifetime of an application, a session, or a request.
 
@@ -38,6 +46,8 @@ There are (for now) two types of scopes available:
 ```typescript
 import {Scope} from 'erange';
 ```
+
+<br />
 
 ---
 
