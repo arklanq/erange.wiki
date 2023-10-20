@@ -59,3 +59,10 @@ Both IoC and DI are simple concepts, but they have deep implications in the way 
 * [Intro to Inversion of Control and Dependency Injection with Spring](https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring)
 * [Dependency injection in JavaScript / snyk.io](https://snyk.io/blog/dependency-injection-in-javascript/)
 * [Dependency Injection - Design Patterns in JavaScript / TomDoesTech](https://www.youtube.com/watch?v=W-Szy00-g_8&ab_channel=TomDoesTech)
+
+<br />
+<p align="right">
+  <a href="https://github.com/arklanq/erange/wiki/About-Erange">
+    <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
+  </a>
+</p>
