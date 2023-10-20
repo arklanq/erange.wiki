@@ -44,3 +44,10 @@ import {Scope} from 'erange';
 \* Actually class name is used as a key to the container's map, not the class itself.
 
 \** Work in progress.
+
+<br />
+<p align="right">
+  <a href="https://github.com/arklanq/erange/wiki/404">
+    <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
+  </a>
+</p>
