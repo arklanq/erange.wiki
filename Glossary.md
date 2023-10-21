@@ -17,10 +17,10 @@ import {type Token} from 'erange';
 **Provider** - represents a factory in the "map" that is capable of creating and/or delivering values to your application.
 
 There are a few different types of providers:
-* class provider - given a class, instantiates it and returns the resulting instance;
-* instance provider - holds a static value that will be cached and reused on resolution;
-* factory provider - calls a factory function on demand and returns a resulting value;
-* alias provider - simply alias to another token.
+* Class provider - given a class, instantiates it and returns the resulting instance;
+* Instance provider - holds a static value that will be cached and reused on resolution;
+* Factory provider - calls a factory function on demand and returns a resulting value;
+* Alias provider - simply alias to another token.
 
 ```typescript
 // It's an internal type, you do not need to import it anywhere
@@ -39,9 +39,9 @@ There are a few different types of providers:
 **Scope** - allows you to reuse values: for the lifetime of an application, a session, or a request.
 
 There are (for now) two types of scopes available:
-* transient scope - a new value will be created with each resolve (like a new class will be instantiated for each resolution);
-* singleton scope - each resolve will return the same value across the container (will be cached forever);
-* custom scope - coming soon\**.
+* Transient scope - a new value will be created with each resolve (like a new class will be instantiated for each resolution);
+* Singleton scope - each resolve will return the same value across the container (will be cached forever);
+* Custom scope - coming soon\**.
 
 ```typescript
 import {Scope} from 'erange';
