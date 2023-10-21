@@ -18,7 +18,7 @@ import {type Token} from 'erange';
 
 There are a few different types of providers:
 * class provider - given a class, instantiates it and returns the resulting instance;
-* instance provider - static value we will reuse in our code;
+* instance provider - holds a static value that will be cached and reused on resolution;
 * factory provider - calls a factory function on demand and returns a resulting value;
 * alias provider - simply alias to another token.
 
