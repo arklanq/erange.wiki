@@ -79,6 +79,8 @@ import {container, Scope} from 'erange';
 container.bind(Store).toClass(Store).inScope(Scope.SINGLETON);
 ```
 
+### WORK IN PROGRESS
+
 ---
 
 * Actually class name is used as a key to the container's map, not the class itself.
