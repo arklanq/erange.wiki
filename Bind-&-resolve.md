@@ -1,5 +1,5 @@
 In some cases, you want to create a binding and instantly resolve the value that comes from the binding.
-The "Instant resolution" feature was created for such purposes.
+The "bind & resolve" feature was created for such purposes.
 
 Call a `.resolve()` method right after the end of the binding creation chain.
 
@@ -17,7 +17,7 @@ const store: Store = container.bind(Store).resolve();
 
 <br/>
 
-➡️ You've taught the container how to create and manage values; now it's time to finally put them to use. Please proceed to the 'Resolution' section.
+➡️ TO-DO
 
 <br />
 <p align="right">
