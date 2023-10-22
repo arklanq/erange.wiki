@@ -56,6 +56,12 @@ Coming soon.
 ¯\_(ツ)_/¯
 ```
 
+<br/>
+
+ℹ️ Wohooo, the binding is created!
+
+➡️ But that's not all for the Binding DSL yet. Learn more about instant resolution feature on the next page.
+
 <br />
 <p align="right">
   <a href="https://github.com/arklanq/erange/wiki/Instant-resolution">
