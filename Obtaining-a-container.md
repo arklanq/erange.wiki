@@ -20,7 +20,7 @@ const customContainer = new Container({...options});
 
 ---
 
-\* The `unstable_useNewDecoratorsSyntax` option is not documented right now as it is a very experimental feature now.
+\* The `unstable_useNewDecoratorsSyntax` option is not documented right now as it is a very experimental feature.
 
 <br />
 <p align="right">
