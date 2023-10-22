@@ -10,7 +10,7 @@ We will delve deeper into these two solutions on the following pages of this gui
 
 <br />
 <p align="right">
-  <a href="https://github.com/arklanq/erange/wiki/resolve">
+  <a href="https://github.com/arklanq/erange/wiki/Resolve">
     <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
   </a>
 </p>
