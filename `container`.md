@@ -1,8 +1,19 @@
 There are two types of [Containers](https://github.com/arklanq/erange/wiki/Glossary) you can work with:
-* Global, shared instance - accessible via `import {container} from 'erange'` import, doesn't require any configuration, works out of the box, but it is shared with all applications and libraries that may also use it.
 
-First grab the instance of the container, custom instance, or the global one. For the sake of clarity in this guide, we will use the global one, but the same patterns apply also to custom container instances.
+* Global, shared instance - accessible globally, doesn't require any configuration, works out of the box, but it is shared with all other applications and libraries that may also use it alongside.
 
 ```typescript
 import {container} from 'erange';
 ```
+
+* Custom instance - created manually, managed by the developer, more customizable, allows usage with experimental `unstable_useNewDecoratorsSyntax` option\*.
+
+```typescript
+import {Container} from 'erange';
+
+const customContainer = new Container({...options});
+```
+
+---
+
+\* The `unstable_useNewDecoratorsSyntax` option is not documented right now as it is a very experimental feature now.
