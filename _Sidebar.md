@@ -5,7 +5,7 @@
 * [About Erange](https://github.com/arklanq/erange/wiki/About-Erange)
 * [Glossary](https://github.com/arklanq/erange/wiki/Glossary)
 * [Binding](https://github.com/arklanq/erange/wiki/Binding)
-  * [`container`](https://github.com/arklanq/erange/wiki/container%)
+  * [`container`](https://github.com/arklanq/erange/wiki/container)
   * [`.bind(...)`](https://github.com/arklanq/erange/wiki/.bind(...))
   * [`.toClass(...)`](https://github.com/arklanq/erange/wiki/.toClass(...))
   * [`.toInstance(...)`](https://github.com/arklanq/erange/wiki/Binding)
