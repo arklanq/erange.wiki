@@ -7,7 +7,7 @@
 * [Binding](https://github.com/arklanq/erange/wiki/Binding)
   * [Obtaining a container](https://github.com/arklanq/erange/wiki/Obtaining-a-container)
   * [Binding token](https://github.com/arklanq/erange/wiki/Binding-token)
-  * [`.toClass(...)`](https://github.com/arklanq/erange/wiki/.toClass(...))
+  * [Applying provider](https://github.com/arklanq/erange/wiki/Applying-provider)
   * [`.toInstance(...)`](https://github.com/arklanq/erange/wiki/Binding)
   * [`.toFactory(...)`](https://github.com/arklanq/erange/wiki/Binding)
   * [`.toAlias(...)`](https://github.com/arklanq/erange/wiki/Binding)
