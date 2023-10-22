@@ -16,7 +16,7 @@ class Store {
 }
 ```
 
-Now you can start with the `.bind(...)` directive, just to the next page to see how.
+Now you can start with the `.bind(...)` directive, jump to the next page to see how.
 
 <br />
 <p align="right">
