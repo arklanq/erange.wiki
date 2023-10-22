@@ -1,4 +1,4 @@
-The Erange's container is responsible for creating, storing, as well as managing the life cycle of the values we store in it. However, before the container can do this, we need to instruct it how to do it. Here comes the binding logic.
+The Erange's container is responsible for creating, storing, as well as managing the life cycle of the values we store in it. However, before the container can do so, we need to instruct it how to do it. Here comes the binding logic.
 
 When you add a new binding to a container, you implicitly instruct it how to create and manage the value you want to acquire later.
 
