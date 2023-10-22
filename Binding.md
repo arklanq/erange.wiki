@@ -17,6 +17,11 @@ class Store {
 Now you can start with the `.bind(...)` directive, just to the next page to see how.
 
 <br />
+<p align="right">
+  <a href="https://github.com/arklanq/erange/wiki/Binding">
+    <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
+  </a>
+</p>
 
 **1.** First grab the instance of the container, custom instance, or the global one. For the sake of clarity in this guide, we will use the global one, but the same patterns apply also to custom container instances.
 
