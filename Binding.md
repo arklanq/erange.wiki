@@ -26,7 +26,3 @@ class Store {
     <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
   </a>
 </p>
-
----
-
-* Actually class name is used as a key to the container's map, not the class itself.
