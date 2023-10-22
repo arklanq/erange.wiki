@@ -11,6 +11,8 @@ const config = container.config<Config>(configSymbol);
 const store: Store = container.resolve(Store);
 ```
 
+<br/>
+
 ➡️ But what if you want to resolve a value instantly, right after it is bound to the container? Have a look at the next page.
 
 <br />
