@@ -26,7 +26,7 @@ const symbol = Symbol('METADATA_ANCHOR');
 
 > We commonly refer to the `.bind(...)` method and all subsequent methods as 'directives'.
 
-> By using the `.bind(...)` directive you are using the so-called "Binding DSL", another buzzy word 😀.
+> By using the directives you are taking advantage of the so-called "Binding DSL", another buzzy word 😀.
 
 <br />
 <p align="right">
