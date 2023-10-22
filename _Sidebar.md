@@ -10,3 +10,4 @@
   * [Applying provider](https://github.com/arklanq/erange/wiki/Applying-provider)
   * [Picking scope](https://github.com/arklanq/erange/wiki/Picking-scope)
   * [Instant resolution](https://github.com/arklanq/erange/wiki/Instant-resolution)
+* [Useful tips & tricks](https://github.com/arklanq/erange/wiki/Useful-tips-&-tricks)
