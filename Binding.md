@@ -29,7 +29,7 @@ class Store {
 
 ---
 
-**2.** Call a [`.bind(...)`](https://github.com/arklanq/erange/wiki/%60.bind(...)%60) directive on the container.
+**2.** Call a [`.bind(...)`](https://github.com/arklanq/erange/wiki/.bind(...)) directive on the container.
 
 <br />
 
