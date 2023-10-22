@@ -46,6 +46,8 @@ container.bind(Store).toInstance(new Store()).inScope(Scope.SINGLETON);
 container.bind(Store).toAlias('STORE').inScope(Scope.SINGLETON);
 ```
 
+<br/>
+
 * `.inScope(customObject)` - picks [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
 
 Coming soon.
