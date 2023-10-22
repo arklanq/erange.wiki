@@ -16,7 +16,9 @@ class Store {
 }
 ```
 
-First, you have to learn how you can acquire the `container` instance, which you can learn from the next page.
+<br />
+
+Now, you have to learn how you can acquire the `container` instance, which you can learn from the next page.
 
 <br />
 <p align="right">
