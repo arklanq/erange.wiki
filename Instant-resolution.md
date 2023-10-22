@@ -17,4 +17,4 @@ const store: Store = container.bind(Store).resolve();
 
 <br/>
 
-ℹ️ That's all for now. I advise you to also look at [Useful tips & tricks](https://github.com/arklanq/erange/wiki/Useful-tips-&-tricks) page to get better knowledge of some useful tricks you can use in Erange.
+➡️ You've taught the container how to create and manage values; now it's time to finally put them to use. Please proceed to the 'Resolution' section.
