@@ -6,7 +6,7 @@
 * [Glossary](https://github.com/arklanq/erange/wiki/Glossary)
 * [Binding](https://github.com/arklanq/erange/wiki/Binding)
   * [Obtaining a container](https://github.com/arklanq/erange/wiki/Obtaining-a-container)
-  * [`.bind(...)`](https://github.com/arklanq/erange/wiki/.bind(...))
+  * [Binding token](https://github.com/arklanq/erange/wiki/Binding-token)
   * [`.toClass(...)`](https://github.com/arklanq/erange/wiki/.toClass(...))
   * [`.toInstance(...)`](https://github.com/arklanq/erange/wiki/Binding)
   * [`.toFactory(...)`](https://github.com/arklanq/erange/wiki/Binding)
