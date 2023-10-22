@@ -1,5 +1,3 @@
-## WORK IN PROGRESS, CAN BE A BIT CHAOS NOW
-
 The Erange's container is responsible for creating, storing, as well as managing the life cycle of the values we store in it. However, before the container can do so, we need to instruct it how to do it. Here comes the binding logic.
 
 When you add a new binding to a container, you implicitly instruct it how to create and manage the value you want to acquire later.
@@ -18,7 +16,7 @@ class Store {
 
 <br />
 
-➡️ Now, you have to learn how you can acquire the `container` instance, which you can learn from the next page.
+➡️ Now you need to find out how to obtain a container instance, which you will learn from the next page.
 
 <br />
 <p align="right">
