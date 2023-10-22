@@ -4,7 +4,7 @@ When you add a new binding to a container, you implicitly instruct it how to cre
 
 ---
 
-**0.** Let's prepare some sample code in advance that we will use later.
+Let's start with some sample code that we will use later.
 
 ```typescript
 class Store {
@@ -13,6 +13,8 @@ class Store {
   }
 }
 ```
+
+Now you can start with the `.bind(...)` directive, just to the next page to see how.
 
 <br />
 
