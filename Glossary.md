@@ -20,7 +20,7 @@ There are a few different types of providers:
 * **Class provider** - given a class, instantiates it and returns the resulting instance;
 * **Instance provider** - holds a static value that will be cached and reused on resolution;
 * **Factory provider** - calls a factory function on demand and returns a resulting value;
-* **Alias provider** - simply alias to another token.
+* **Alias provider** - simply an alias to another token.
 
 ```typescript
 // It's an internal type, you do not need to import it anywhere
