@@ -1,4 +1,4 @@
-Picking a [Scope](https://github.com/arklanq/erange/wiki/Glossary) is the third (and optional) step in the process of binding creation.
+:three: Picking a [Scope](https://github.com/arklanq/erange/wiki/Glossary) is the third (and optional) step in the process of binding creation.
 
 Call follow-up `.inScope(...)` method, providing the appropriate [Scope](https://github.com/arklanq/erange/wiki/Glossary) enum value.
 
