@@ -17,11 +17,11 @@ const store: Store = container.bind(Store).resolve();
 
 <br/>
 
-➡️ TO-DO
+➡️ That's all for the values resolution. You can jump straight to code or read "Useful tips & tricks" on the next page.
 
 <br />
 <p align="right">
-  <a href="https://github.com/arklanq/erange/wiki/Resolution">
+  <a href="https://github.com/arklanq/erange/wiki/Useful-tips-&-tricks">
     <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
   </a>
 </p>
