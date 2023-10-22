@@ -24,7 +24,7 @@ import {container} from 'erange';
 
 <br />
 
-**2.** Call the [`.bind(...)`](https://github.com/arklanq/erange/wiki/%60.bind(...)%60) directive on the container.
+**2.** Call a [`.bind(...)`](https://github.com/arklanq/erange/wiki/%60.bind(...)%60) directive on the container.
 
 <br />
 
