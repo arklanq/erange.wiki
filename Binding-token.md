@@ -15,12 +15,12 @@ container.bind(2);
 const symbol = Symbol('METADATA_ANCHOR');
 ```
 
-➡️ Once you have created a binding with the token, it is time to apply the appropriate provider. Hop on the next page to see how.
-
 ℹ️ If you abandon the binding process at this step the container will deduct some reasonable defaults:
 
 * If the token is a string, number, or symbol, an [Instance provider](https://github.com/arklanq/erange/wiki/Glossary) will be created automatically, storing the same value as the token represents.
 * If the token is a class, a [Class provider](https://github.com/arklanq/erange/wiki/Glossary) will be created.
+
+➡️ Once you have created a binding with the token, it is time to apply the appropriate provider. Hop on the next page to see how.
 
 <br />
 
