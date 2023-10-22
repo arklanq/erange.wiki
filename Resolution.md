@@ -6,7 +6,7 @@ You can acquire the values from the container (aka "resolve them") in two ways:
 
 * or by using [`.resolve()`](https://github.com/arklanq/erange/wiki/bind-&-resolve) directive as the last call on the Binding DSL chain.
 
-We will delve deeper into these two solutions on the following pages of this guide.
+➡️ We will delve deeper into these two solutions on the following pages of this guide.
 
 <br />
 <p align="right">
