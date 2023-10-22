@@ -32,7 +32,7 @@ import {container} from 'erange';
 container.bind(Store)
 ```
 
-If you abandon the binding process at this step the container will deduct some reasonable defaults:
+✅ If you abandon the binding process at this step the container will deduct some reasonable defaults:
 
 * If the token is a string, number, or symbol, an [Instance provider](https://github.com/arklanq/erange/wiki/Glossary) will be created automatically, storing the same value as the token represents.
 * If the token is a class, a [Class provider](https://github.com/arklanq/erange/wiki/Glossary) will be created.
@@ -60,7 +60,7 @@ In our example, we are instructing the container to bind the [Class provider](ht
 
 We will also cover each type of provider in the following guides.
 
-If you abandon the binding process at this step the container will deduct some reasonable defaults:
+✅ If you abandon the binding process at this step the container will deduct some reasonable defaults:
 
 * If the provider is a [Class provider](https://github.com/arklanq/erange/wiki/Glossary) or [Factory provider](https://github.com/arklanq/erange/wiki/Glossary), the [Transient scope](https://github.com/arklanq/erange/wiki/Glossary) will be chosen.
 * If the provider is an [Instance provider](https://github.com/arklanq/erange/wiki/Glossary) or [Alias provider](https://github.com/arklanq/erange/wiki/Glossary), the [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary) will be chosen. In fact, it doesn't make sense to choose different scope for this kind of providers.
