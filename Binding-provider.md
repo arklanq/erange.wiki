@@ -38,3 +38,12 @@ container.bind(Store).toAlias('GLOBAL_STORE');
 
 * If the provider is a [Class provider](https://github.com/arklanq/erange/wiki/Glossary) or [Factory provider](https://github.com/arklanq/erange/wiki/Glossary), the [Transient scope](https://github.com/arklanq/erange/wiki/Glossary) will be chosen.
 * If the provider is an [Instance provider](https://github.com/arklanq/erange/wiki/Glossary) or [Alias provider](https://github.com/arklanq/erange/wiki/Glossary), the [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary) will be chosen. In fact, it doesn't make sense to choose different scope for this kind of providers.
+
+➡️ Once you have created a binding with the token, it is time to apply the appropriate provider. Hop on the next page to see how.
+
+<br />
+<p align="right">
+  <a href="https://github.com/arklanq/erange/wiki/.toClass(...)">
+    <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
+  </a>
+</p>
