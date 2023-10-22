@@ -1,7 +1,5 @@
 By binding the [Token](https://github.com/arklanq/erange/wiki/Glossary) we are creating the new [Binding](https://github.com/arklanq/erange/wiki/Glossary), like a key-value pair in a "map". To make a new Binding we will use the `.bind(...)` method which is available on an instance of the container.
 
-> We commonly refer to the `.bind(...)` method and all subsequent methods as 'directives'.
-
 Simply call the `.bind(...)` method on the container and provide an appropriate [Token](https://github.com/arklanq/erange/wiki/Glossary). 
 
 ```typescript
@@ -25,6 +23,8 @@ const symbol = Symbol('METADATA_ANCHOR');
 ➡️ Once you have created a binding with the token, it is time to apply the appropriate provider. Hop on the next page to see how.
 
 <br />
+
+> We commonly refer to the `.bind(...)` method and all subsequent methods as 'directives'.
 
 > By using the `.bind(...)` directive you are using the so-called "Binding DSL", another buzzy word 😀.
 
