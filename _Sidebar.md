@@ -9,6 +9,7 @@
   * [Binding token](https://github.com/arklanq/erange/wiki/Binding-token)
   * [Applying provider](https://github.com/arklanq/erange/wiki/Applying-provider)
   * [Picking scope](https://github.com/arklanq/erange/wiki/Picking-scope)
-  * [Instant resolution](https://github.com/arklanq/erange/wiki/Instant-resolution)
 * [Resolution](https://github.com/arklanq/erange/wiki/Resolution)
+  * [Resolve](https://github.com/arklanq/erange/wiki/Instant-resolution)
+  * [Bind & resolve](https://github.com/arklanq/erange/wiki/Bind-&-resolve)
 * [Useful tips & tricks](https://github.com/arklanq/erange/wiki/Useful-tips-&-tricks)
