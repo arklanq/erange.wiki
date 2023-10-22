@@ -8,5 +8,5 @@
   * [Obtaining a container](https://github.com/arklanq/erange/wiki/Obtaining-a-container)
   * [Binding token](https://github.com/arklanq/erange/wiki/Binding-token)
   * [Applying provider](https://github.com/arklanq/erange/wiki/Applying-provider)
-  * [Picking scope](https://github.com/arklanq/erange/wiki/404)
-  * [Instant resolution](https://github.com/arklanq/erange/wiki/404)
+  * [Picking scope](https://github.com/arklanq/erange/wiki/Picking-scope)
+  * [Instant resolution](https://github.com/arklanq/erange/wiki/Instant-resolution)
