@@ -1,3 +1,5 @@
+Binding a [Token](https://github.com/arklanq/erange/wiki/Glossary) is the first (and mandatory) step in the process of binding creation.
+
 By binding the [Token](https://github.com/arklanq/erange/wiki/Glossary) we are creating the new [Binding](https://github.com/arklanq/erange/wiki/Glossary), like a key-value pair in a "map". To make a new Binding we will use the `.bind(...)` method which is available on an instance of the container.
 
 Simply call the `.bind(...)` method on the container and provide an appropriate [Token](https://github.com/arklanq/erange/wiki/Glossary). 
