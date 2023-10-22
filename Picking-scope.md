@@ -60,11 +60,11 @@ Coming soon.
 
 ℹ️ Wohooo, the binding is created!
 
-➡️ But that's not all for the Binding DSL yet. Learn more about instant resolution feature on the next page.
+➡️ You've taught the container how to create and manage values; now it's time to finally put them to use. Please proceed to the 'Resolution' section.
 
 <br />
 <p align="right">
-  <a href="https://github.com/arklanq/erange/wiki/Instant-resolution">
+  <a href="https://github.com/arklanq/erange/wiki/Resolution">
     <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
   </a>
 </p>
