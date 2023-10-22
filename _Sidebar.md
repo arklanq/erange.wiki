@@ -10,6 +10,6 @@
   * [Applying provider](https://github.com/arklanq/erange/wiki/Applying-provider)
   * [Picking scope](https://github.com/arklanq/erange/wiki/Picking-scope)
 * [Resolution](https://github.com/arklanq/erange/wiki/Resolution)
-  * [Resolve](https://github.com/arklanq/erange/wiki/resolve)
-  * [Bind & resolve](https://github.com/arklanq/erange/wiki/bind-&-resolve)
+  * [Resolve](https://github.com/arklanq/erange/wiki/Resolve)
+  * [Bind & resolve](https://github.com/arklanq/erange/wiki/Bind-&-resolve)
 * [Useful tips & tricks](https://github.com/arklanq/erange/wiki/Useful-tips-&-tricks)
