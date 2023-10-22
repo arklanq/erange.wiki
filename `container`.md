@@ -14,7 +14,9 @@ import {Container} from 'erange';
 const customContainer = new Container({...options});
 ```
 
-Once you know how to acquire an instance of the container, let's proceed to the binding logic (next page).
+<br/>
+
+➡️ Once you know how to acquire an instance of the container, let's proceed to the binding logic (next page).
 
 ---
 
