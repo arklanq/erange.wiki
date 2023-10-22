@@ -1,4 +1,4 @@
-Applying a [Provider](https://github.com/arklanq/erange/wiki/Glossary) is the second (and optional) step in the process of binding creation.
+:two: Applying a [Provider](https://github.com/arklanq/erange/wiki/Glossary) is the second (and optional) step in the process of binding creation.
 
 Simply invoke the next method on the chain returned by the `.bind(...)` directive. There are four methods available to bind a provider that follow the common semantic `.to_____(...)`:
 
