@@ -7,7 +7,7 @@
 * [Binding](https://github.com/arklanq/erange/wiki/Binding)
   * [`container`](https://github.com/arklanq/erange/wiki/%60container%60)
   * [`.bind(...)`](https://github.com/arklanq/erange/wiki/%60.bind(...)%60)
-  * [`.toClass(...)`](https://github.com/arklanq/erange/wiki/Binding)
+  * [`.toClass(...)`](https://github.com/arklanq/erange/wiki/%60.toClass(...)%60)
   * [`.toInstance(...)`](https://github.com/arklanq/erange/wiki/Binding)
   * [`.toFactory(...)`](https://github.com/arklanq/erange/wiki/Binding)
   * [`.toAlias(...)`](https://github.com/arklanq/erange/wiki/Binding)
