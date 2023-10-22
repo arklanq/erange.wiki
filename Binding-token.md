@@ -1,3 +1,5 @@
+By binding the [Token](https://github.com/arklanq/erange/wiki/Glossary) we are creating the new [Binding](https://github.com/arklanq/erange/wiki/Glossary), like a key-value pair in a "map".
+
 `.bind(...)` - is a method available on an instance of the container. We commonly name `.bind(...)` method as a "directive".
 
 Simply call the `.bind(...)` method on the container and provide an appropriate [Token](https://github.com/arklanq/erange/wiki/Glossary). 
