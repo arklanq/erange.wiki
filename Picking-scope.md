@@ -2,6 +2,8 @@ Picking a [Scope](https://github.com/arklanq/erange/wiki/Glossary) is the third 
 
 Call follow-up `.inScope(...)` method, providing the appropriate [Scope](https://github.com/arklanq/erange/wiki/Glossary) enum value.
 
+<br/>
+
 * `.inScope(Scope.TRANSIENT)` - picks [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
 
 A new value will be created with each resolve (like a new class will be instantiated for each resolution).
@@ -21,6 +23,8 @@ container.bind(Store).toInstance(new Store()).inScope(Scope.TRANSIENT);
 // ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with aliases.
 container.bind(Store).toAlias('STORE').inScope(Scope.TRANSIENT);
 ```
+
+<br/>
 
 * `.inScope(Scope.SINGLETON)` - picks [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary).
 
