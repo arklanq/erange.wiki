@@ -5,14 +5,11 @@ Call a `.resolve()` method right after the end of the binding creation chain.
 
 ```typescript
 // Call .resolve() at the end
-const pp: PaymentProvider = container.bind(PaymentProvider).toClass(PayPalPaymentProvider).inScope(Scope.SINGLETON).resolve();
-
-// Scope here is optional and defaults to Singleton scope.
-const port: string = container.bind('SERVER_PORT').toInstance(3000).resolve();
-
-// Provider here is optional and defaults to Class provider.
-// Scope here is also optional and defaults to Transient scope.
-const store: Store = container.bind(Store).resolve();
+const pp: PaymentProvider = container
+                              .bind(PaymentProvider)
+                              .toClass(PayPalPaymentProvider)
+                              .inScope(Scope.SINGLETON)
+                              .resolve();
 ```
 
 <br/>
