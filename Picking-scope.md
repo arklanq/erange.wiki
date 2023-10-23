@@ -1,10 +1,10 @@
 :three: Picking a [Scope](https://github.com/arklanq/erange/wiki/Glossary) is the third (and optional) step in the process of binding creation.
 
-Call follow-up `.inScope(...)` method, providing the appropriate [Scope](https://github.com/arklanq/erange/wiki/Glossary) enum value.
+Call follow-up `.in(...)` method, providing the appropriate [Scope](https://github.com/arklanq/erange/wiki/Glossary) enum value.
 
 <br/>
 
-* `.inScope(Scope.TRANSIENT)` - picks [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(Scope.TRANSIENT)` - picks [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
 
 A new value will be created with each resolve.
 
@@ -12,21 +12,21 @@ A new value will be created with each resolve.
 import {container, Scope} from 'erange';
 
 // ✅ A new class instance will be created FOR EACH resolve.
-container.bind(Store).toClass(Store).inScope(Scope.TRANSIENT);
+container.bind(Store).toClass(Store).in(Scope.TRANSIENT);
 
 // ✅ Factory function will be run EACH TIME we want to resolve the `Store` class.
-container.bind(Store).toClass(() => new Store()).inScope(Scope.TRANSIENT);
+container.bind(Store).toClass(() => new Store()).in(Scope.TRANSIENT);
 
 // ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with static values.
-container.bind(Store).toInstance(new Store()).inScope(Scope.TRANSIENT);
+container.bind(Store).toInstance(new Store()).in(Scope.TRANSIENT);
 
 // ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with aliases.
-container.bind(Store).toAlias('STORE').inScope(Scope.TRANSIENT);
+container.bind(Store).toAlias('STORE').in(Scope.TRANSIENT);
 ```
 
 <br/>
 
-* `.inScope(Scope.SINGLETON)` - picks [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(Scope.SINGLETON)` - picks [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary).
 
 Each resolve will return the same value across the container (will be cached forever);
 
@@ -34,21 +34,21 @@ Each resolve will return the same value across the container (will be cached for
 import {container, Scope} from 'erange';
 
 // ✅ A new class instance will be created ONCE, CACHED, and returned for each subsequent resolve.
-container.bind(Store).toClass(Store).inScope(Scope.SINGLETON);
+container.bind(Store).toClass(Store).in(Scope.SINGLETON);
 
 // ✅ Factory function will be run ONCE, its result will be CACHED and returned for each subsequent resolve.
-container.bind(Store).toClass(() => new Store()).inScope(Scope.SINGLETON);
+container.bind(Store).toClass(() => new Store()).in(Scope.SINGLETON);
 
 // ✅ Defined value will be stored in the cache and returned for each subsequent resolve.
-container.bind(Store).toInstance(new Store()).inScope(Scope.SINGLETON);
+container.bind(Store).toInstance(new Store()).in(Scope.SINGLETON);
 
 // ✅ Instruct resolution algorithm to look for value under different token. This instruction is saved forever in the cache.
-container.bind(Store).toAlias('STORE').inScope(Scope.SINGLETON);
+container.bind(Store).toAlias('STORE').in(Scope.SINGLETON);
 ```
 
 <br/>
 
-* `.inScope(customObject)` - picks [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(customObject)` - picks [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
 
 Coming soon.
 
