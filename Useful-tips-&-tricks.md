@@ -12,15 +12,15 @@ const store: Store = container.bind(Store).resolve();
 
 ```typescript
 // Full binding syntax
-const pp: PaymentProvider = container.bind(PaymentProvider).toClass(PayPalPaymentProvider).inScope(Scope.SINGLETON).resolve();
+container.bind(PaymentProvider).toClass(PayPalPaymentProvider).inScope(Scope.SINGLETON);
 
 // Provider here is optional and defaults to Class provider so we omit the `.toClass(...)` directive.
 // Learn more about default providers: https://github.com/arklanq/erange/wiki/Binding-token
-const store: Store = container.bind(Store).in(Scope.SINGLETON).resolve();
+container.bind(Store).in(Scope.SINGLETON);
 
 // Scope here is optional and defaults to Singleton scope so we omit the `.inScope(...)` directive.
 // Learn more about default scopes: https://github.com/arklanq/erange/wiki/Applying-provider
-const port: string = container.bind('SERVER_PORT').toInstance(3000).resolve();
+container.bind('SERVER_PORT').toInstance(3000);
 
 // Concise syntax: provider defaults to Class provider and scope defaults to Transient scope.
 container.bind(ErrorBoundary);
