@@ -6,7 +6,7 @@ Call follow-up `.inScope(...)` method, providing the appropriate [Scope](https:/
 
 * `.inScope(Scope.TRANSIENT)` - picks [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
 
-A new value will be created with each resolve (like a new class will be instantiated for each resolution).
+A new value will be created with each resolve.
 
 ```typescript
 import {container, Scope} from 'erange';
