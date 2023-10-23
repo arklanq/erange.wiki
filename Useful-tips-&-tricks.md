@@ -24,5 +24,8 @@ container.bind('SERVER_PORT').toInstance(3000);
 
 // Concise syntax: provider defaults to Class provider and scope defaults to Transient scope.
 container.bind(ErrorBoundary);
+
+// Concise syntax: provider defaults to Instance provider and scope defaults to Singleton scope.
+container.bind()
 ```
 
