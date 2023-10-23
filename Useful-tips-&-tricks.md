@@ -18,7 +18,7 @@ container.bind(PaymentProvider).toClass(PayPalPaymentProvider).inScope(Scope.SIN
 // Learn more about default providers: https://github.com/arklanq/erange/wiki/Binding-token
 container.bind(Store).in(Scope.SINGLETON);
 
-// Scope here is optional and defaults to Singleton scope so we omit the `.inScope(...)` directive.
+// Scope here is optional and defaults to Singleton scope so we omit the `.in(...)` directive.
 // Learn more about default scopes: https://github.com/arklanq/erange/wiki/Applying-provider
 container.bind('SERVER_PORT').toInstance(3000);
 
