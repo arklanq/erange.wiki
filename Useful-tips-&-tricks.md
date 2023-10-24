@@ -23,9 +23,11 @@ container.bind(Store).in(Scope.SINGLETON);
 container.bind('SERVER_PORT').toInstance(3000);
 
 // Concise syntax: provider defaults to Class provider and scope defaults to Transient scope.
+// On resolve we will get an instance of the ErrorBoundary class.
 container.bind(ErrorBoundary);
 
 // Concise syntax: provider defaults to Instance provider and scope defaults to Singleton scope.
-container.bind()
+// On resolve we will get simply the same string as the token is: 'SAMPLE_TEXT'.
+container.bind('SAMPLE_TEXT');
 ```
 
