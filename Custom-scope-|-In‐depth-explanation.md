@@ -1,9 +1,11 @@
-More understandable:
+> Since the concept of custom scopes is non-trivial, we will discuss it here.
+
+#### Understand the topic
 - The value will be produced once and cached.
 - As long as you have access to the anchor, the value will be there - cached.
 - Once you lose access to the anchor, ie. there are no more references to this anchor, the value will be purged.
 
-**Example**
+#### Example, step by step, explained
 - In the example below we are building a simple Express.js app with one middleware and one route handler.
 - In the middleware, we will create a `User` object and bind it in the container, applying custom scope and using the request object as an anchor.
 - When the route handler is invoked, you have access to a `request` object, thanks to this you can resolve the value, passing (the same) request object as an anchor to `.resolve(...)` directive.
