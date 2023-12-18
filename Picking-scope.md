@@ -26,7 +26,7 @@ container.bind(Store).toAlias('STORE').in(Scope.TRANSIENT);
 
 <br/>
 
-* `.in(Scope.SINGLETON)` - apply [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(Scope.SINGLETON)` - apply [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary). This is the default scope, if not provided explicitly.
 
 Each resolution will return the same value, always, across the container (will be cached forever).
 
