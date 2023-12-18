@@ -64,11 +64,11 @@ container.bind('APP_PORT').toInstance(3000).in(app);
 
 // Resolve the value using the anchor
 // Second argument is mandatory here in order to resolve value for custom scope instead of globally
-console.log( container.resolve('APP_PORT', app) ); // 3000
+/* ✅ */ console.log( container.resolve('APP_PORT', app) ); // 3000
 
 // Once you loose an access to the anchor you are not able to resolve the value
 app = null;
-container.resolve('APP_PORT', app); // BindingResolutionException !
+/* ❌ */ console.log( container.resolve('APP_PORT', app) ); // BindingResolutionException !
 
 // If there are no more references to the anchor (express app), the container will purge cached value for this custom scope as well.
 // Magic! Interested how it works? See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap
