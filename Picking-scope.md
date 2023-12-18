@@ -4,9 +4,9 @@ Call follow-up `.in(...)` method, providing the appropriate [Scope](https://gith
 
 <br/>
 
-* `.in(Scope.TRANSIENT)` - picks [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(Scope.TRANSIENT)` - apply [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
 
-A new value will be created with each resolve.
+Each resolution will produce a new value.
 
 ```typescript
 import {container, Scope} from 'erange';
@@ -26,9 +26,9 @@ container.bind(Store).toAlias('STORE').in(Scope.TRANSIENT);
 
 <br/>
 
-* `.in(Scope.SINGLETON)` - picks [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(Scope.SINGLETON)` - apply [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary).
 
-Each resolve will return the same value across the container (will be cached forever);
+Each resolution will return the same value, always, across the container (will be cached forever).
 
 ```typescript
 import {container, Scope} from 'erange';
@@ -48,19 +48,40 @@ container.bind(Store).toAlias('STORE').in(Scope.SINGLETON);
 
 <br/>
 
-* `.in(customObject)` - picks [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(customObject)` - apply [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
 
-Coming soon.
+Each resolution will return the same value for the same anchor (will be cached for the lifespan of an anchor).
 
 ```typescript
-¯\_(ツ)_/¯
+import {container} from 'erange';
+import express from 'express';
+
+// Define what will be the anchor, in out case it will be express app
+let app = express();
+
+// Setup custom scope binding, using `app` as a custom scope's anchor
+container.bind('APP_PORT').toInstance(3000).in(app);
+
+// Resolve the value using the anchor
+// Second argument is mandatory here in order to resolve value for custom scope instead of globally
+console.log( container.resolve('APP_PORT', app) ); // 3000
+
+// Once you loose an access to the anchor you are not able to resolve the value
+app = null;
+container.resolve('APP_PORT', app); // BindingResolutionException !
+
+// If there are no more references to the anchor (express app), the container will purge cached value for this custom scope as well.
+// Magic! Interested how it works? See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap
+
 ```
+
+> Since the concept of custom scopes is non-trivial, we will discuss it in a dedicated section on [Custom scope | In‐depth explanation](https://github.com/arklanq/erange/wiki/Custom-scope-%7C-In%E2%80%90depth-explanation).
 
 <br/>
 
 ℹ️ Wohooo, the binding is created!
 
-➡️ You've taught the container how to create and manage values; now it's time to finally put them to use. Please proceed to the 'Resolution' section.
+➡️ You've taught the container how to create and manage values; now it's time to put them to use. Please proceed to the 'Resolution' section.
 
 <br />
 <p align="right">
