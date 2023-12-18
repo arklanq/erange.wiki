@@ -48,7 +48,7 @@ container.bind(Store).toAlias('STORE').in(Scope.SINGLETON);
 
 <br/>
 
-* `.in(customObject)` - apply [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
+* `.in(anchor)` - apply [Custom scope](https://github.com/arklanq/erange/wiki/Glossary).
 
 Each resolution will return the same value for the same anchor (will be cached for the lifespan of an anchor).
 
