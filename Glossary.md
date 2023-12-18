@@ -41,7 +41,7 @@ There are a few different types of providers:
 There are (for now) two types of scopes available:
 * **Transient scope** - a new value will be created with each resolve (like a new class will be instantiated for each resolution);
 * **Singleton scope** - each resolve will return the same value across the container (will be cached forever);
-* **Custom scope** - bound value will be tied to the lifespan of the scope's anchor.
+* **Custom scope** - bound value will be tied to the lifespan of the anchor (cached as long as the anchor lives).
 
 ```typescript
 import {Scope} from 'erange';
