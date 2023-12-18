@@ -56,7 +56,7 @@ Each resolution will return the same value for the same anchor (will be cached f
 import {container} from 'erange';
 import express from 'express';
 
-// Define what will be the anchor, in out case it will be express app
+// Define what will be the anchor, in our case it will be express app
 let app = express();
 
 // Setup custom scope binding, using `app` as a custom scope's anchor
