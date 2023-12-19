@@ -16,13 +16,13 @@ container.bind(PaymentProvider).toClass(PayPalPaymentProvider).inScope(Scope.SIN
 
 // Provider here is optional and defaults to Class provider so we omit the `.toClass(...)` directive.
 // Learn more about default providers: https://github.com/arklanq/erange/wiki/Binding-token
-container.bind(Store).in(Scope.SINGLETON);
+container.bind(Store).in(Scope.TRANSIENT);
 
 // Scope here is optional and defaults to Singleton scope so we omit the `.in(...)` directive.
 // Learn more about default scopes: https://github.com/arklanq/erange/wiki/Applying-provider
 container.bind('SERVER_PORT').toInstance(3000);
 
-// Concise syntax: provider defaults to Class provider and scope defaults to Transient scope.
+// Concise syntax: provider defaults to Class provider and scope defaults to Singleton scope.
 // On resolve we will get an instance of the ErrorBoundary class.
 container.bind(ErrorBoundary);
 
