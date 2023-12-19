@@ -90,3 +90,7 @@ See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Obj
 ```
 
 ---
+
+### What is an anchor?
+
+Any object (not null), function, and symbol are considered to be valid anchors for custom scope.
