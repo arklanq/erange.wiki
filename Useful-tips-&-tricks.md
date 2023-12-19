@@ -1,10 +1,19 @@
 The following tips and tricks are presented here to make your life easier while working with Erange.
 
+<br/>
+
 * In some cases, you want to create a binding and instantly resolve the value that comes from the binding. The ["bind & resolve"](https://github.com/arklanq/erange/wiki/Bind-&-resolve) feature was created for such purposes.
 
 ```typescript
 const store: Store = container.bind(Store).resolve();
 ```
+
+<br/>
+
+* Harness the power of Custom scopes
+
+Jump to [Custom scope | In‐depth explanation](https://github.com/arklanq/erange/wiki/Custom-scope-%7C-In%E2%80%90depth-explanation)
+section and see how powerful it can be!
 
 <br/>
 
@@ -30,4 +39,3 @@ container.bind(ErrorBoundary);
 // On resolve we will get simply the same string as the token is: 'SAMPLE_TEXT'.
 container.bind('SAMPLE_TEXT');
 ```
-
