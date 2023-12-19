@@ -85,7 +85,7 @@ function worker() {
 
 If there are no more references to the anchor (request object in our case), the container will erase bindings and purge values associated with the no longer accessible anchor.
 
-### How does it works?
+### How does it work?
 See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap
 ```
 
