@@ -75,7 +75,9 @@ app = null;
 
 ```
 
-> Since the concept of custom scopes is non-trivial, we will discuss it in a dedicated section on [Custom scope | In‐depth explanation](https://github.com/arklanq/erange/wiki/Custom-scope-%7C-In%E2%80%90depth-explanation).
+> **1** | Any object (not null), function, and symbol are considered to be valid anchors for custom scope.
+
+> **2** | Since the concept of custom scopes is non-trivial, we will discuss it in a dedicated section on [Custom scope | In‐depth explanation](https://github.com/arklanq/erange/wiki/Custom-scope-%7C-In%E2%80%90depth-explanation).
 
 <br/>
 
