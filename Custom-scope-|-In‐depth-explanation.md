@@ -49,7 +49,7 @@ app.use((request, response, next) => {
 });
 ```
 
-- When the route handler is invoked, you have access to a `request` object, thanks to this you can resolve the value, passing (the same) request object as an anchor tothe  `.resolve(...)` directive.
+- When the route handler is invoked, you have access to a `request` object, thanks to this you can resolve the value, passing (the same) request object as an anchor to the `.resolve(...)` directive.
 
 ```javascript
 // Route handler
