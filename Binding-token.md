@@ -14,7 +14,8 @@ container.bind('SERVER_PORT');
 // ... number
 container.bind(2);
 // ... or symbol
-const symbol = Symbol('METADATA_ANCHOR');
+const metadataSymbol = Symbol('METADATA_ANCHOR');
+container.bind(metadataSymbol);
 ```
 
 ℹ️ If you abandon the binding process at this step the container will deduct some reasonable defaults:
