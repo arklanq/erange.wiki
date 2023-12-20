@@ -6,7 +6,7 @@ Since the concept of custom scopes is non-trivial, we will discuss it here in de
 
 ### Understand the topic
 - The value will be produced once and cached.
-- As long as you have access to the anchor, the value will be stored in the container, cached.
+- As long as you have access to the anchor, the value will be stored in the container's cache.
 - Once you lose access to the anchor, ie. there are no more references to this anchor, the value will be purged.
 
 ---
@@ -49,7 +49,7 @@ app.use((request, response, next) => {
 });
 ```
 
-- When the route handler is invoked, you have access to a `request` object, thanks to this you can resolve the value, passing (the same) request object as an anchor to `.resolve(...)` directive.
+- When the route handler is invoked, you have access to a `request` object, thanks to this you can resolve the value, passing (the same) request object as an anchor tothe  `.resolve(...)` directive.
 
 ```javascript
 // Route handler
