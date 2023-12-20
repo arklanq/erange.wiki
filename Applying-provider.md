@@ -36,8 +36,7 @@ container.bind(Store).toAlias('GLOBAL_STORE');
 
 ℹ️ If you abandon the binding process at this step the container will deduct some reasonable defaults:
 
-* If the provider is a [Class provider](https://github.com/arklanq/erange/wiki/Glossary) or [Factory provider](https://github.com/arklanq/erange/wiki/Glossary), the [Transient scope](https://github.com/arklanq/erange/wiki/Glossary) will be chosen.
-* If the provider is an [Instance provider](https://github.com/arklanq/erange/wiki/Glossary) or [Alias provider](https://github.com/arklanq/erange/wiki/Glossary), the [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary) will be chosen.
+* [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary) will be applied as a default scope.
 
 ➡️ You have already created a binding with a token and applied chosen provider. It's time to pick a scope, see the next page.
 
