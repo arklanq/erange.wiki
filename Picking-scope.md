@@ -4,28 +4,6 @@ Call follow-up `.in(...)` method, providing the appropriate [Scope](https://gith
 
 <br/>
 
-* `.in(Scope.TRANSIENT)` - apply [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
-
-Each resolution will produce a new value.
-
-```typescript
-import {container, Scope} from 'erange';
-
-// ✅ A new class instance will be created FOR EACH resolve.
-container.bind(Store).toClass(Store).in(Scope.TRANSIENT);
-
-// ✅ Factory function will be run EACH TIME we want to resolve the `Store` class.
-container.bind(Store).toClass(() => new Store()).in(Scope.TRANSIENT);
-
-// ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with static values.
-container.bind(Store).toInstance(new Store()).in(Scope.TRANSIENT);
-
-// ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with aliases.
-container.bind(Store).toAlias('STORE').in(Scope.TRANSIENT);
-```
-
-<br/>
-
 * `.in(Scope.SINGLETON)` - apply [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary). This is the default scope, if not provided explicitly.
 
 Each resolution will return the same value, always, across the container (will be cached forever).
@@ -44,6 +22,28 @@ container.bind(Store).toInstance(new Store()).in(Scope.SINGLETON);
 
 // ✅ Instruct resolution algorithm to look for value under different token. This instruction is saved forever in the cache.
 container.bind(Store).toAlias('STORE').in(Scope.SINGLETON);
+```
+
+<br/>
+
+* `.in(Scope.TRANSIENT)` - apply [Transient scope](https://github.com/arklanq/erange/wiki/Glossary).
+
+Each resolution will produce a new value.
+
+```typescript
+import {container, Scope} from 'erange';
+
+// ✅ A new class instance will be created FOR EACH resolve.
+container.bind(Store).toClass(Store).in(Scope.TRANSIENT);
+
+// ✅ Factory function will be run EACH TIME we want to resolve the `Store` class.
+container.bind(Store).toClass(() => new Store()).in(Scope.TRANSIENT);
+
+// ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with static values.
+container.bind(Store).toInstance(new Store()).in(Scope.TRANSIENT);
+
+// ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with aliases.
+container.bind(Store).toAlias('STORE').in(Scope.TRANSIENT);
 ```
 
 <br/>
