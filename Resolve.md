@@ -5,10 +5,13 @@ The easiest and straightforward way to get values from the container (indirectly
 const port = container.resolve<number>('SERVER_PORT');
 
 // Resolve value bound via symbol (configSymbol)
-const config = container.config<Config>(configSymbol);
+const config = container.resolve<Config>(configSymbol);
 
 // If you are resolving a class instance that is bound via the class itself (class name) you don't have to instruct typescript additionally on the output type.
 const store: Store = container.resolve(Store);
+
+// Resolve value using the custom context
+const user = container.resolve<User>('USER', request);
 ```
 
 <br/>
