@@ -59,7 +59,7 @@ import express from 'express';
 // Define what will be the anchor, in our case it will be express app
 let app = express();
 
-// Setup custom scope binding, using `app` as a custom scope's anchor
+// Setup custom scope binding, using `app` as an anchor
 container.bind('APP_PORT').toInstance(3000).in(app);
 
 // Resolve the value using the anchor
