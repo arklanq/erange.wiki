@@ -78,7 +78,7 @@ function worker() {
 }
 ```
 
-- We would like to make some cleanup here to remove the bound value (user object) from the container as the request-response lifecycle has ended, there is no point in keeping these values any longer. Fortunately, you do not have to do this manually, erange will erase those bindings and their respective values from the container **automatically**.
+- We aim to clean up the container by removing the bound user object after the request-response lifecycle has ended, as there is no reason to keep it any longer. This process is handled automatically by **erange**, which erases the bindings and their associated values without any manual intervention.
 
 ```markdown
 ### But how?
