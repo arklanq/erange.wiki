@@ -6,7 +6,7 @@ There are two types of [Containers](https://github.com/arklanq/erange/wiki/Gloss
 import {container} from 'erange';
 ```
 
-* Custom instance - created manually, managed by the developer, more customizable, allows usage with experimental `unstable_useNewDecoratorsSyntax` option\*.
+* Custom instance - created manually, managed by the developer, more customizable.
 
 ```typescript
 import {Container} from 'erange';
@@ -19,8 +19,6 @@ const customContainer = new Container({...options});
 ➡️ Once you know how to acquire an instance of the container, let's proceed to the binding logic (next page).
 
 ---
-
-\* The `unstable_useNewDecoratorsSyntax` option is not documented right now as it is a very experimental feature.
 
 <br />
 <p align="right">
