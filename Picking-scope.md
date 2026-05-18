@@ -2,6 +2,10 @@
 
 Call follow-up `.in(...)` method, providing the appropriate [Scope](https://github.com/arklanq/erange/wiki/Glossary) enum value.
 
+```typescript
+import { Scope } from 'erange';
+```
+
 <br/>
 
 * `.in(Scope.SINGLETON)` - apply [Singleton scope](https://github.com/arklanq/erange/wiki/Glossary). This is the default scope, if not provided explicitly.
@@ -9,13 +13,11 @@ Call follow-up `.in(...)` method, providing the appropriate [Scope](https://gith
 Each resolution will return the same value, always, across the container (will be cached forever).
 
 ```typescript
-import {container, Scope} from 'erange';
-
 // ✅ A new class instance will be created ONCE, CACHED, and returned for each subsequent resolve.
 container.bind(Store).toClass(Store).in(Scope.SINGLETON);
 
 // ✅ Factory function will be run ONCE, its result will be CACHED and returned for each subsequent resolve.
-container.bind(Store).toClass(() => new Store()).in(Scope.SINGLETON);
+container.bind(Store).toFactory(() => new Store()).in(Scope.SINGLETON);
 
 // ✅ Defined value will be stored in the cache and returned for each subsequent resolve.
 container.bind(Store).toInstance(new Store()).in(Scope.SINGLETON);
@@ -31,13 +33,11 @@ container.bind(Store).toAlias('STORE').in(Scope.SINGLETON);
 Each resolution will produce a new value.
 
 ```typescript
-import {container, Scope} from 'erange';
-
 // ✅ A new class instance will be created FOR EACH resolve.
 container.bind(Store).toClass(Store).in(Scope.TRANSIENT);
 
 // ✅ Factory function will be run EACH TIME we want to resolve the `Store` class.
-container.bind(Store).toClass(() => new Store()).in(Scope.TRANSIENT);
+container.bind(Store).toFactory(() => new Store()).in(Scope.TRANSIENT);
 
 // ❌ Invalid logic, this configuration has no effect. Transient scope has nothing to do with static values.
 container.bind(Store).toInstance(new Store()).in(Scope.TRANSIENT);
@@ -53,7 +53,6 @@ container.bind(Store).toAlias('STORE').in(Scope.TRANSIENT);
 Each resolution will return the same value for the same anchor (will be cached for the lifespan of an anchor).
 
 ```typescript
-import {container} from 'erange';
 import express from 'express';
 
 // Define what will be the anchor, in our case it will be express app

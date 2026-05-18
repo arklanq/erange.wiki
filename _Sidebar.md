@@ -12,5 +12,6 @@
 * [Resolution](https://github.com/arklanq/erange/wiki/Resolution)
   * [Resolve](https://github.com/arklanq/erange/wiki/Resolve)
   * [Bind & resolve](https://github.com/arklanq/erange/wiki/Bind-&-resolve)
+* [Modular container](https://github.com/arklanq/erange/wiki/Modular-container)
 * [Custom scope | In‐depth explanation](https://github.com/arklanq/erange/wiki/Custom-scope-%7C-In%E2%80%90depth-explanation)
 * [Useful tips & tricks](https://github.com/arklanq/erange/wiki/Useful-tips-&-tricks)

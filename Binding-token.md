@@ -2,12 +2,10 @@
 
 By binding the [Token](https://github.com/arklanq/erange/wiki/Glossary) we are creating the new [Binding](https://github.com/arklanq/erange/wiki/Glossary), like a key-value pair in a "map". To make a new Binding we will use the `.bind(...)` method which is available on an instance of the container.
 
-Simply call the `.bind(...)` method on the container and provide an appropriate [Token](https://github.com/arklanq/erange/wiki/Glossary). 
+Simply call the `.bind(...)` method on the container and provide an appropriate [Token](https://github.com/arklanq/erange/wiki/Glossary).
 
 ```typescript
-import {container} from 'erange';
-
-// Token can be a class (class name will be used)
+// Token can be a class (the class itself acts as the key)
 container.bind(Store);
 // ... string
 container.bind('SERVER_PORT');

@@ -20,10 +20,39 @@ container.bind(Store).toInstance(new Store());
 
 * `.toFactory(...)` - applies [Factory provider](https://github.com/arklanq/erange/wiki/Glossary).
 
-Calls a factory function on demand and returns a resulting value;
+Calls a factory on demand and returns the resulting value. The factory may be either a function or a class with a `create()` method.
+
+##### Function factory
+
+The simplest form. The function receives the container as its only argument and returns the value:
 
 ```typescript
-container.bind(Store).toFactory(() => new Store());
+container.bind(Store).toFactory((container) => new Store());
+```
+
+##### Class factory
+
+Useful when the factory needs its own dependencies or internal state. Implement the `ClassFactory<V>` interface — a class with a single `create(): V` method. The container instantiates the factory once and reuses it, passing itself to the factory's constructor so the factory can resolve whatever it needs.
+
+```typescript
+import { Container, type ClassFactory } from 'erange';
+
+class StoreFactory implements ClassFactory<Store> {
+  private readonly logger: Logger;
+  private readonly config: StoreConfig;
+
+  public constructor(container: Container) {
+    this.logger = container.resolve<Logger>('LOGGER');
+    this.config = container.resolve<StoreConfig>('STORE_CONFIG');
+  }
+
+  public create(): Store {
+    this.logger.info('Creating a Store');
+    return new Store(this.config);
+  }
+}
+
+container.bind(Store).toFactory(StoreFactory);
 ```
 
 * `.toAlias(...)` - applies [Alias provider](https://github.com/arklanq/erange/wiki/Glossary).

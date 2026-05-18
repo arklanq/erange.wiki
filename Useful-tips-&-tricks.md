@@ -21,7 +21,7 @@ section and see how powerful it can be!
 
 ```typescript
 // Full binding syntax
-container.bind(PaymentProvider).toClass(PayPalPaymentProvider).inScope(Scope.SINGLETON);
+container.bind(PaymentProvider).toClass(PayPalPaymentProvider).in(Scope.SINGLETON);
 
 // Provider here is optional and defaults to Class provider so we omit the `.toClass(...)` directive.
 // Learn more about default providers: https://github.com/arklanq/erange/wiki/Binding-token
@@ -39,3 +39,10 @@ container.bind(ErrorBoundary);
 // On resolve we will get simply the same string as the token is: 'SAMPLE_TEXT'.
 container.bind('SAMPLE_TEXT');
 ```
+
+<br />
+<p align="right">
+  <a href="https://github.com/arklanq/erange/wiki/Modular-container">
+    <img src="https://img.shields.io/badge/next-1769aa?style=for-the-badge" height="32">
+  </a>
+</p>

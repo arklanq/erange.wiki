@@ -1,18 +1,22 @@
 There are two types of [Containers](https://github.com/arklanq/erange/wiki/Glossary) you can work with:
 
-* Global, shared instance - accessible globally, doesn't require any configuration, works out of the box, but it is shared with all other applications and libraries that may also use it alongside.
+* **`Container`** — the basic container, suitable for the majority of applications.
 
 ```typescript
-import {container} from 'erange';
+import { Container } from 'erange';
+
+const container = new Container();
 ```
 
-* Custom instance - created manually, managed by the developer, more customizable.
+* **`ModularContainer`** — extends `Container` with module support (import/export between containers). See the dedicated [Modular container](https://github.com/arklanq/erange/wiki/Modular-container) page.
 
 ```typescript
-import {Container} from 'erange';
+import { ModularContainer } from 'erange';
 
-const customContainer = new Container({...options});
+const container = new ModularContainer();
 ```
+
+> ℹ️ Erange no longer ships a global `container` singleton — you create the instance yourself, once, and pass it around as needed. From this page on, all examples assume `container` is already available in scope.
 
 <br/>
 

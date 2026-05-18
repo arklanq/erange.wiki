@@ -8,7 +8,7 @@ Call a `.resolve()` method right after the end of the binding creation chain.
 const pp: PaymentProvider = container
                               .bind(PaymentProvider)
                               .toClass(PayPalPaymentProvider)
-                              .inScope(Scope.SINGLETON)
+                              .in(Scope.SINGLETON)
                               .resolve();
 ```
 
